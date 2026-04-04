@@ -1,0 +1,10 @@
+intervaltree==3.1.0
+ipykernel==6.19.2
+jupyter==1.0.0
+matplotlib==3.7.2
+numpy==1.26.4
+pandas==1.5.3
+scipy==1.10.1
+torch==2.2.1
+wandb==0.19.7
+
